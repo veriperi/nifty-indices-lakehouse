@@ -1,0 +1,14 @@
+# Core pipeline (local mode)
+pyspark==3.5.1
+python-dotenv==1.0.1
+
+# S3 mode
+boto3==1.34.144
+
+# Tests
+pytest==8.2.2
+chispa==0.10.1
+
+# Optional stages (install only when you reach them)
+# snowflake-connector-python==3.11.0
+# apache-airflow==2.9.2

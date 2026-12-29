@@ -1,0 +1,14 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+data/raw_source/
+lake/
+*.parquet
+.DS_Store
+spark-warehouse/
+derby.log
+metastore_db/
+# exports/ is intentionally committed: small CSVs behind the Tableau dashboard
