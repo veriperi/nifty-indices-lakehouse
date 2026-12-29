@@ -10,6 +10,7 @@ Gold tables feed a Tableau Public dashboard on **Nifty vs India VIX** and **sect
 - **Implemented, not yet run in production:** AWS S3 storage mode (`STORAGE_MODE=s3`), Airflow DAG, optional Snowflake load.
 
 **Live dashboard:** https://public.tableau.com/app/profile/veriperi/viz/IndianMarketFearandSectorRotation/IndianMarketFearSectorRotation20152026
+![Dashboard](docs/dashboard.png)
 
 ```
 Kaggle CSVs (1-min bars, 8 indices)
